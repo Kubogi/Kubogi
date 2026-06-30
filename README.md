@@ -21,7 +21,7 @@ Repository contains architecture and engineering documentation only.
 ### [CS1101S MIDI to Source pipeline](https://github.com/Kubogi/cs1101s-midi-to-source)
 A small Python pipeline that converts a MIDI file into Source code for NUS CS1101S's sound contest (I actually won!).
 
-### [Rythmus (WIP)](https://github.com/PenguinPiplup/rythmus)
+### [Chronia (WIP)](https://kubogi.itch.io/chronia)
 A 2D rhythm game in Unity/C# that mixes movement mechanics with rhythm gameplay. Currently in development.
 
 ## Writing
