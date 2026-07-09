@@ -6,6 +6,18 @@ Codeforces peak: [1990 (Candidate Master)](http://codeforces.com/profile/not_rai
 
 I mostly use TypeScript and Python, C++ for contests, and Unity/C# for game stuff.
 
+## Featured Project
+
+### Chronia (WIP)
+
+A movement-based rhythm game built in Unity.
+
+![Gameplay](https://raw.githubusercontent.com/Kubogi/Kubogi/refs/heads/main/chronia_gameplay.gif)
+
+A fast-paced rhythm game where you control a runner, weaving through patterns while saying on-beat.
+
+Play now: https://kubogi.itch.io/chronia
+
 ## Projects
 
 ### [Student Cohort Management System](https://github.com/Kubogi/cohort-manager-docs)
@@ -20,9 +32,6 @@ Repository contains architecture and engineering documentation only.
 
 ### [CS1101S MIDI to Source pipeline](https://github.com/Kubogi/cs1101s-midi-to-source)
 A small Python pipeline that converts a MIDI file into Source code for NUS CS1101S's sound contest (I actually won!).
-
-### [Chronia (WIP)](https://kubogi.itch.io/chronia)
-A 2D rhythm game in Unity/C# that mixes movement mechanics with rhythm gameplay. Currently in development.
 
 ## Writing
 I write about my projects here:
