@@ -14,7 +14,7 @@ A movement-based rhythm game built in Unity.
 
 ![Gameplay](https://raw.githubusercontent.com/Kubogi/Kubogi/refs/heads/main/chronia_gameplay.gif)
 
-A fast-paced rhythm game where you control a runner, weaving through patterns while saying on-beat.
+Chronia is a rhythm game that combines traditional note hitting with character movement. Instead of staying on fixed lanes, you'll move across the playfield to navigate patterns while staying in rhythm.
 
 Play now: https://kubogi.itch.io/chronia
 
