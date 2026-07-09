@@ -8,7 +8,7 @@ I mostly use TypeScript and Python, C++ for contests, and Unity/C# for game stuf
 
 ## Featured Project
 
-### Chronia (WIP)
+### [Chronia (WIP)](https://kubogi.itch.io/chronia)
 
 A movement-based rhythm game built in Unity.
 
