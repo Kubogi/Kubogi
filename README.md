@@ -12,7 +12,7 @@ I mostly use TypeScript and Python, C++ for contests, and Unity/C# for game stuf
 
 A movement-based rhythm game built in Unity.
 
-![Gameplay](https://raw.githubusercontent.com/Kubogi/Kubogi/refs/heads/main/chronia_gameplay.gif)
+![Gameplay](https://raw.githubusercontent.com/Kubogi/Kubogi/refs/heads/main/v0.3.0-gameplay.gif)
 
 Chronia is a rhythm game that combines traditional note hitting with character movement. Instead of staying on fixed lanes, you'll move across the playfield to navigate patterns while staying in rhythm.
 
