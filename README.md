@@ -39,5 +39,3 @@ I write about my projects here:
 - [Using Python to win a JavaScript contest](https://kubogi.github.io/2026/01/06/cs1101s-sound.html)
 - [More on my blog](https://kubogi.github.io)
 
-<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/8bcb5c96-311a-4110-97d7-a31da89eb059" />
-
